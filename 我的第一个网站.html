@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>我的第一个网站</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: Arial, sans-serif;
+    }
+    
+    .header {
+      position: relative;
+      padding: 20px;
+      padding-right: 120px;
+    }
+    
+    h1 {
+      font-size: 28px;
+    }
+    
+    .img1 {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      width: 100px;
+      height: 100px;
+    }
+    
+    .content {
+      padding: 0 20px 20px;
+    }
+    
+    .img2-box {
+      position: relative;
+      width: 100%;
+    }
+    
+    .img2 {width: 100%;
+      height: auto;          /* 高度自适应，显示完整图片 */
+      display: block;
+    }
+    
+    .white-box {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: white;
+      padding: 30px 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+      text-align: center;
+    }
+    
+    .white-box p {
+      margin: 0 0 20px 0;
+      color: #333;
+      font-size: 18px;
+      font-weight: bold;
+    }
+    
+    .white-box button {
+      padding: 10px 25px;
+      margin: 0 8px;
+      background: black;
+      color: white;
+      border: 2px solid black;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: all 0.3s;
+    }
+    
+    .white-box button:hover {
+      background: white;
+      color: black;
+    }
+  </style>
+</head>
+<body>
+  <div class="header"><h1>Hello !</h1>
+    <img class="img1" src="https://i.imgs.ovh/2026/04/13/ZtNf7t.jpeg" alt="cs">
+  </div>
+  
+  <div class="content">
+    <p>这是我的第一个网站。</p>
+  </div>
+  
+  <div class="img2-box">
+    <img class="img2" src="https://i.imgs.ovh/2026/04/13/ZKkSqd.jpeg" alt="ZKkSqd">
+    
+    <div class="white-box">
+      <p>太给面了，还特地点进来</p>
+      <button onclick="alert('精彩马上回来')">嗯嗯</button>
+      <button onclick="alert('祝你越来越好')">必须的</button>
+    </div>
+  </div>
+
+</body>
+</html>
